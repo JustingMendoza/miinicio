@@ -1,0 +1,220 @@
+<!DOCTYPE html>
+<html class="scroll-smooth" lang="en">
+<head>
+    <meta charset="utf-8"/>
+    <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+    <link href="https://fonts.googleapis.com" rel="preconnect"/>
+    <link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,700;1,400&amp;family=Manrope:wght@200;300;400;600&amp;display=swap" rel="stylesheet"/>
+    <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+    <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+    <script src="tailwind.config.js"></script>
+    <link rel="stylesheet" href="styles.css"/>
+</head>
+<body class="bg-background text-on-surface selection:bg-primary-fixed-dim">
+<!-- TopNavBar -->
+<nav class="fixed top-0 w-full z-50 bg-[#fdf9f4]/70 dark:bg-[#1c1c19]/70 backdrop-blur-xl">
+<div class="flex justify-between items-center px-8 py-6 max-w-7xl mx-auto">
+<a class="font-serif italic text-2xl text-[#a03f28] dark:text-[#ffb4a3]" href="#">Justing Mendoza Apaza</a>
+<div class="hidden md:flex items-center space-x-12">
+<a class="tracking-widest uppercase text-xs font-semibold text-[#615e59] dark:text-[#ebe8e3] hover:text-[#a03f28] transition-colors" href="#">Home</a>
+<a class="tracking-widest uppercase text-xs font-semibold text-[#a03f28] dark:text-[#ffb4a3] border-b-2 border-[#ffb4a3] pb-1" href="#">Menu</a>
+<a class="tracking-widest uppercase text-xs font-semibold text-[#615e59] dark:text-[#ebe8e3] hover:text-[#a03f28] transition-colors" href="#">Reservations</a>
+<a class="tracking-widest uppercase text-xs font-semibold text-[#615e59] dark:text-[#ebe8e3] hover:text-[#a03f28] transition-colors" href="#">Contact</a>
+</div>
+<button class="bg-gradient-to-br from-primary to-primary-container text-on-primary px-8 py-3 rounded-full text-sm font-semibold tracking-wide hover:opacity-80 transition-all duration-300 active:scale-95">
+                Book a Table
+            </button>
+</div>
+</nav>
+<main class="pt-32 pb-24">
+<!-- Hero Section -->
+<header class="max-w-7xl mx-auto px-8 mb-24">
+<div class="flex flex-col md:flex-row items-end gap-12">
+<div class="flex-1">
+<span class="text-primary font-serif italic text-xl mb-4 block">The Summer Collection</span>
+<h1 class="text-7xl md:text-8xl font-serif text-on-surface leading-tight tracking-tight">Hearth &amp; Harvest</h1>
+<p class="mt-8 text-secondary text-lg max-w-xl font-light leading-relaxed">
+                        A curated selection of seasonal ingredients sourced from local artisans, prepared over open flame to celebrate the purity of nature's bounty.
+                    </p>
+</div>
+<div class="w-full md:w-1/3 aspect-[4/5] overflow-hidden rounded-xl">
+<img alt="Rustic Table Setting" class="w-full h-full object-cover" data-alt="close-up of a rustic wooden restaurant table with flickering candlelight, linen napkins, and a glass of red wine in soft focus" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAvtvzDhPBwMFvOMV-FDKM2UOj8vl1vmZ4PmqtAK6m2ZhP86gV9hMK3Ab9UJAwPsvUfUMDEKp-g-EC8T-tjrkoiVzbwRgF3_YL5dW-b04n2AT82er0Uux-IX-WjqAdVNKHmlad4wdltfnQdsVwfAk9rOq15egvDbp4TQGpYAX22DDh1rJD6zxbZC6ZP3hR22FA4S7fJ4okgNkZqX-UYwCvJIeQ6R4ViPpp1tFPNCkxzc1qzQz7i6LJcmLAQmikp_dNwwVfabKFDv81F"/>
+</div>
+</div>
+</header>
+<!-- Menu Navigation (Anchor Links) -->
+<div class="sticky top-24 z-40 mb-16 px-8">
+<div class="max-w-fit mx-auto bg-surface/70 backdrop-blur-md px-2 py-2 rounded-full flex gap-2">
+<a class="px-8 py-2 rounded-full text-sm font-semibold tracking-wider uppercase bg-primary text-on-primary shadow-lg" href="#appetizers">Appetizers</a>
+<a class="px-8 py-2 rounded-full text-sm font-semibold tracking-wider uppercase text-secondary hover:bg-surface-container-low transition-all" href="#mains">Mains</a>
+<a class="px-8 py-2 rounded-full text-sm font-semibold tracking-wider uppercase text-secondary hover:bg-surface-container-low transition-all" href="#desserts">Desserts</a>
+</div>
+</div>
+<!-- Appetizers Section (Bento Grid Style) -->
+<section class="max-w-7xl mx-auto px-8 mb-32" id="appetizers">
+<div class="flex items-center gap-4 mb-12">
+<h2 class="text-4xl font-serif">Appetizers</h2>
+<div class="h-px flex-1 bg-outline-variant/30"></div>
+<span class="text-secondary-fixed-dim font-serif italic">Small Plates</span>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-12 gap-8">
+<div class="md:col-span-7 bg-surface-container-lowest p-10 rounded-xl relative overflow-hidden group">
+<div class="relative z-10 flex flex-col h-full justify-between">
+<div>
+<div class="flex justify-between items-start mb-4">
+<h3 class="text-3xl font-serif">Wood-Fired Burrata</h3>
+<span class="text-primary font-serif text-2xl">$18</span>
+</div>
+<p class="text-secondary max-w-md leading-relaxed">Creamy burrata served with blistered heirloom tomatoes, aged balsamic reduction, and house-made sourdough crisps charred over oak.</p>
+<div class="mt-6 flex gap-2">
+<span class="px-3 py-1 bg-secondary-container text-on-secondary-container rounded-md text-xs uppercase font-bold tracking-tighter">Vegetarian</span>
+</div>
+</div>
+</div>
+<div class="absolute -right-20 -bottom-20 w-80 h-80 opacity-10 group-hover:opacity-100 transition-all duration-700">
+<img alt="Burrata" class="w-full h-full object-cover rounded-full" data-alt="overhead view of creamy burrata cheese with colorful tomatoes and vibrant green basil oil on a ceramic plate" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAUuWGQVc06J3VtFWZyx5rLLquVlbpiLBaE7QOHCsf1yO9gwc26hf46potOp4pXau-emWAP-7oNqZkIF0FCG9fMlt8YL-zZF4mgJv-ymiR_wjkE5DIFEmomnggABHbJmRptXUxQEtrBOpprxIp5BgZJYxlpaVGc0F1-cZ9x78JnVRbSAbX1PiY6qNfyRPPsujfqIYa1pD7juxUaBH0sqk91hz7JmwFMg0f_gvm4uXIDMzfdjq57l86486tmAeWwalylu1WMmwUCPF8r"/>
+</div>
+</div>
+<div class="md:col-span-5 bg-surface-container-low p-10 rounded-xl">
+<div class="flex justify-between items-start mb-4">
+<h3 class="text-2xl font-serif">Truffle Arancini</h3>
+<span class="text-primary font-serif text-xl">$16</span>
+</div>
+<p class="text-secondary leading-relaxed">Crispy risotto spheres stuffed with wild mushrooms and black truffle, served with a delicate saffron aioli.</p>
+</div>
+<div class="md:col-span-5 bg-surface-container-low p-10 rounded-xl">
+<div class="flex justify-between items-start mb-4">
+<h3 class="text-2xl font-serif">Charred Octopus</h3>
+<span class="text-primary font-serif text-xl">$22</span>
+</div>
+<p class="text-secondary leading-relaxed">Sustainably sourced octopus with chorizo crumble, potato foam, and smoked paprika oil.</p>
+</div>
+<div class="md:col-span-7 aspect-[16/7] overflow-hidden rounded-xl">
+<img alt="Plated Dish" class="w-full h-full object-cover" data-alt="dramatic lighting on a minimalist plated appetizer featuring edible flowers and precise sauce droplets on a dark slate plate" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBiCcGnGsfy1SN6ekMxuBfIGjGqE31bFPcU0x6asTAqdi7g2KuwhZ5vpN2ZEDuJhK6jNzmG-cguAvn7GWWk__xqHxywjzhZGubHf36Tk9ukUFb9TGetGrbr22SClc1vPu790OtQvPUOFJw7JvLqicEsia6ZBxyHHKzC6eu_E2lqbSAIScA0GobkgcW7RcvJ-wRpsodXSiB9pwbA8E1_j9ZaLLLgr8NPskroLiwSUOEcJmxEKrowPjhyNzMpopQUXR-ViWMGtht4m5-q"/>
+</div>
+</div>
+</section>
+<!-- Mains Section (Asymmetric Editorial Style) -->
+<section class="tonal-shift-bg py-32 mb-32" id="mains">
+<div class="max-w-7xl mx-auto px-8">
+<div class="flex flex-col md:flex-row justify-between items-baseline mb-24">
+<h2 class="text-6xl md:text-7xl font-serif">The Mains</h2>
+<p class="text-secondary font-serif italic text-xl mt-4">The centerpiece of the table</p>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-2 gap-24 items-center">
+<div class="relative">
+<div class="aspect-[3/4] rounded-xl overflow-hidden shadow-2xl">
+<img alt="Signature Steak" class="w-full h-full object-cover" data-alt="perfectly cooked medium-rare tomahawk steak with roasted garlic and rosemary sprigs on a rustic cutting board" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBmEKIibMfVMJj08lpnUgUqv2uOImm9fbTRRHwCJ9Ga59WgYNWa2LpQ8xQroT7P-6iZNOTe01wO8rrbJlqoHeN8g-_OApUVviIRH42rVI-9hEcDIG69J6nUbXJjjGCtxpSiKb_BKzYIYMscEM5LxLAqyd6Gt1v_5Z3-Tq5ZnB2--5j2WYrPncfHy30mXpU9Gx1Vgia41QtObkBXYgMcfwtH9aDuONPIWbHJ1HxUrvb0btMTUGSgR5evNapHjq5efl_O0EeI4yUC51IJ"/>
+</div>
+<div class="absolute -bottom-12 -right-12 bg-surface p-12 rounded-xl shadow-xl max-w-xs hidden lg:block">
+<h4 class="font-serif text-2xl mb-2">Heritage Beef</h4>
+<p class="text-secondary text-sm font-light">Sourced from the rolling hills of the Hudson Valley, dry-aged for 45 days.</p>
+</div>
+</div>
+<div class="space-y-16">
+<div class="group">
+<div class="flex justify-between items-baseline border-b border-outline-variant/20 pb-4 mb-4">
+<h3 class="text-3xl font-serif group-hover:text-primary transition-colors">Wagyu Ribeye</h3>
+<span class="text-2xl font-serif text-primary">$68</span>
+</div>
+<p class="text-secondary leading-relaxed text-lg">Seared over cherrywood embers, served with bone marrow butter and truffled pomme purée.</p>
+</div>
+<div class="group">
+<div class="flex justify-between items-baseline border-b border-outline-variant/20 pb-4 mb-4">
+<h3 class="text-3xl font-serif group-hover:text-primary transition-colors">Cedar-Plank Salmon</h3>
+<span class="text-2xl font-serif text-primary">$42</span>
+</div>
+<p class="text-secondary leading-relaxed text-lg">Wild-caught Alaskan salmon with a maple-miso glaze, charred seasonal asparagus, and lemon-thyme beurre blanc.</p>
+</div>
+<div class="group">
+<div class="flex justify-between items-baseline border-b border-outline-variant/20 pb-4 mb-4">
+<h3 class="text-3xl font-serif group-hover:text-primary transition-colors">Heritage Roasted Chicken</h3>
+<span class="text-2xl font-serif text-primary">$36</span>
+</div>
+<p class="text-secondary leading-relaxed text-lg">Slow-roasted with heritage herbs, root vegetable confit, and natural pan jus.</p>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Desserts Section (Minimalist Layout) -->
+<section class="max-w-7xl mx-auto px-8 mb-32" id="desserts">
+<div class="text-center mb-24">
+<span class="tracking-[0.5em] uppercase text-xs font-semibold text-primary block mb-4">A Sweet Finale</span>
+<h2 class="text-5xl font-serif">Desserts</h2>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-3 gap-12">
+<div class="text-center">
+<div class="aspect-square rounded-full overflow-hidden mb-8 border-[12px] border-surface-container mx-auto max-w-[280px]">
+<img alt="Chocolate Soufflé" class="w-full h-full object-cover" data-alt="delicate chocolate molten cake dusted with powdered sugar, topped with a fresh raspberry and mint leaf" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBR0sKUz9FWnWeubaWCKBz9qb8M6VtAWClVLnqYLvnbEizFOxITVxT_L36MR8ySMylionY9xs_-YXXuM6IG0Fq617E5E4ZkKqHWdkeM-GnKLFibtfk33gbJALuuMZSUbJA1ELah9LWBJuV-6QjqYwt5g64-MN2-krcXmwQ7zNrlMnVPz6snaekyUSX-McmY8i2BbNCg3ZWNDlAsRsL8H9s_BmGETL92vkUQCRiwfP3LXEX9rbCuN1ugqMQ2I8FU6LYbMex2zK3LetJr"/>
+</div>
+<h3 class="text-2xl font-serif mb-2">Dark Chocolate Fondant</h3>
+<p class="text-primary font-serif mb-4">$14</p>
+<p class="text-secondary text-sm leading-relaxed px-4">70% Peruvian cocoa with a molten center, served with salted caramel gelato.</p>
+</div>
+<div class="text-center">
+<div class="aspect-square rounded-full overflow-hidden mb-8 border-[12px] border-surface-container mx-auto max-w-[280px]">
+<img alt="Deconstructed Lemon Tart" class="w-full h-full object-cover" data-alt="artistic deconstructed lemon meringue tart with peaks of toasted meringue and bright yellow lemon curd" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCFInM7cQZsuQjkXcDhVUUWU-Gt_z_80IX6DX7ZsxVPmMO_ATW1ebUwO4BOaX_cS6LRyLEQc2AEmeLMmU_rDok2jsL70wh8fumE5X2ipZ-15iXMf5_5UKMmtn6DBeHbT-skLfOl4lAyhQo9gCI9M627uYva3KactaCH-_bsObOrECaX-Mx2p6jSFpnpfzXhrIZNE4w8EA4CXZkYSbkltjDDhNtKSxp5OISZ883dRXi1CRC9PiS5x-PUuVCx4qGZacHFQefyx9ttlTgk"/>
+</div>
+<h3 class="text-2xl font-serif mb-2">Meyer Lemon Tart</h3>
+<p class="text-primary font-serif mb-4">$12</p>
+<p class="text-secondary text-sm leading-relaxed px-4">Shortbread crust, honey-lavender meringue, and seasonal berries.</p>
+</div>
+<div class="text-center">
+<div class="aspect-square rounded-full overflow-hidden mb-8 border-[12px] border-surface-container mx-auto max-w-[280px]">
+<img alt="Artisan Cheese Plate" class="w-full h-full object-cover" data-alt="selection of artisanal cheeses on a slate board with honeycomb, dried figs, and walnuts in warm lighting" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBlHGlqjfUHQLhatyUBfYKziAWgnI2IZ6Jarr6uHsE6vHfTids9Vp3S9BeUkZNIWae5L7UIvo013BNO4Tm6U1KuY2-GscjxVhPXvua0FT8GHP98M1XcbQ2Ujjwq000FgkM3dBlC09JbpbFMycc3eC5sOgfIgu9Mp4olDYMssZu7agtPwjWeavHsvynjLMC2IkBaXvsYJCXO5bU4InM0jrcZyL4cBXhW863jHB6Fw-xJHNZ2CROkQXReq1zsUwb13XLBkx-FbEalTsqV"/>
+</div>
+<h3 class="text-2xl font-serif mb-2">Artisan Cheese Board</h3>
+<p class="text-primary font-serif mb-4">$22</p>
+<p class="text-secondary text-sm leading-relaxed px-4">A rotation of three local cheeses, honeycomb, and spiced walnuts.</p>
+</div>
+</div>
+</section>
+<!-- CTA Section -->
+<section class="max-w-7xl mx-auto px-8">
+<div class="bg-primary-container/20 rounded-xl p-16 text-center border border-primary/10">
+<h2 class="text-4xl font-serif mb-6">Experience the Editorial Journey</h2>
+<p class="text-on-surface-variant max-w-xl mx-auto mb-10 text-lg">Tables are limited and highly sought after. We recommend securing your reservation at least two weeks in advance.</p>
+<div class="flex flex-col sm:flex-row justify-center gap-4">
+<button class="bg-primary text-on-primary px-10 py-4 rounded-full font-bold shadow-xl hover:bg-primary/90 transition-all">Book Your Table</button>
+<button class="bg-white/50 backdrop-blur-sm text-on-surface px-10 py-4 rounded-full font-bold border border-outline/20 hover:bg-white transition-all">Gift Cards</button>
+</div>
+</div>
+</section>
+</main>
+<!-- Footer -->
+<footer class="w-full border-t-0 bg-[#f7f3ee] dark:bg-[#31302d]">
+<div class="flex flex-col md:flex-row justify-between items-center px-12 py-16 w-full max-w-7xl mx-auto">
+<div class="mb-8 md:mb-0">
+<span class="font-serif text-xl text-[#615e59] dark:text-[#ebe8e3]">Hearth &amp; Harvest</span>
+<p class="mt-4 text-sm font-light tracking-tight text-[#615e59] dark:text-[#ebe8e3] max-w-xs">
+                    © 2024 The Culinary Editorial. Crafted for the refined palate.
+                </p>
+</div>
+<div class="flex gap-8 items-center">
+<a class="text-sm font-light tracking-tight text-[#615e59] dark:text-[#ebe8e3] hover:text-[#a03f28] underline underline-offset-4 transition-all" href="#">Instagram</a>
+<a class="text-sm font-light tracking-tight text-[#615e59] dark:text-[#ebe8e3] hover:text-[#a03f28] underline underline-offset-4 transition-all" href="#">Facebook</a>
+<a class="text-sm font-light tracking-tight text-[#615e59] dark:text-[#ebe8e3] hover:text-[#a03f28] underline underline-offset-4 transition-all" href="#">Privacy Policy</a>
+<a class="text-sm font-light tracking-tight text-[#615e59] dark:text-[#ebe8e3] hover:text-[#a03f28] underline underline-offset-4 transition-all" href="#">Careers</a>
+</div>
+</div>
+</footer>
+<!-- Floating Menu Tray (Signature Plate) -->
+<div class="fixed bottom-8 left-1/2 -translate-x-1/2 z-50 md:hidden">
+<div class="bg-surface/70 backdrop-blur-xl border border-outline/10 shadow-2xl rounded-full px-6 py-3 flex items-center gap-8">
+<button class="flex flex-col items-center gap-1 text-primary">
+<span class="material-symbols-outlined">restaurant_menu</span>
+<span class="text-[10px] font-bold uppercase tracking-tighter">Menu</span>
+</button>
+<button class="flex flex-col items-center gap-1 text-secondary">
+<span class="material-symbols-outlined">calendar_today</span>
+<span class="text-[10px] font-bold uppercase tracking-tighter">Book</span>
+</button>
+<button class="flex flex-col items-center gap-1 text-secondary">
+<span class="material-symbols-outlined">map</span>
+<span class="text-[10px] font-bold uppercase tracking-tighter">Find</span>
+</button>
+</div>
+</div>
+</body></html>
